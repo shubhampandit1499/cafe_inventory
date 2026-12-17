@@ -1,7 +1,7 @@
 package Products;
 
 public class Product {
-    static int totalProducts = 0;   // static variable: one copy shared by all products
+    public static int totalProducts = 0;   // static variable: one copy shared by all products
     String name;                    // instance variables: each product has its own
     double price;
     int quantity;
